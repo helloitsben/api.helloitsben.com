@@ -1,9 +1,9 @@
 <?php
-namespace Src\System;
+namespace App\DatabaseUtil;
 
 class StoredProcGateways {
 
-    private $dbConnection;
+    private  $dbConnection;
 
     public function __construct($dbConnection) {
         $this->dbConnection = $dbConnection;
