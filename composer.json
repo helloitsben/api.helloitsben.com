@@ -1,0 +1,16 @@
+{
+    "require": {
+        "php": ">=7.2",
+        "slim/slim": "4.4.0"
+    },
+    
+    "config": {
+        "policy": {
+            "advisories": {
+                "ignore": [
+                    "slim/slim"
+            ]
+            }
+        }
+    }
+}
