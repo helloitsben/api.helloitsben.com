@@ -7,8 +7,6 @@ use App\Models\Link;
 
 class LinksController {
     private $storedProcGateways;
-    private $db;
-    private $requestMethod;
 
     public function __construct($dbConnection) {
         $this->storedProcGateways = new StoredProcGateways($dbConnection);
