@@ -15,7 +15,7 @@ class SitePostController {
         $this->storedProcGateways = new StoredProcGateways($dbConnection);
     }
 
-/**
+    /**
      * Get a site post by its type.
      *
      * @param string $postType The type of the post to retrieve.
@@ -53,6 +53,11 @@ class SitePostController {
         return $posts;
     }
 
+    /**
+     * Get the cached links from the database.
+     *
+     * @return array An array of Link objects representing the cached links.
+     */
     private function getLinkCache() {
         $linksCache;
         $linksController = new LinksController($this->db);
@@ -61,6 +66,13 @@ class SitePostController {
         return $linksCache;
     }
 
+    /**
+     * Replace link placeholders in the content with actual URLs from the links cache.
+     *
+     * @param string $content The content containing link placeholders.
+     * @param array $linksCache An array of Link objects representing the cached links.
+     * @return string The content with link placeholders replaced by actual URLs.
+     */
     private function replaceLinkPlaceholders($content, $linksCache) {
 
         if($linksCache === null || empty($linksCache) || empty($content) ) {
