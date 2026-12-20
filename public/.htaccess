@@ -1,0 +1,20 @@
+# Redirect to front controller
+RewriteEngine On
+
+#If they access public directly, push them back to the root
+RewriteRule ^public(/.*)?$ / [R=301,L,NC]
+
+# RewriteBase /
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [QSA,L]
+
+# Allow any .php file
+RewriteCond %{REQUEST_URI} !\.php$ [NC]
+
+# Allow specifically content/style.css
+RewriteCond %{REQUEST_URI} !^/content/styles\.css$
+RewriteCond %{REQUEST_URI} !^/static/
+
+# Deny everything else with a 403 Forbidden
+RewriteRule ^ - [F,L]
