@@ -1,6 +1,8 @@
 # api.helloitsben.com
 A totally unnecessary api backend project for my website... yet here we are.
 
+[![Build and Deploy](https://github.com/helloitsben/api.helloitsben.com/actions/workflows/build-and-deploy.yml/badge.svg)](https://github.com/helloitsben/api.helloitsben.com/actions/workflows/build-and-deploy.yml)
+
 ##  Overview
 I spent over 15 years Architecting and implementing software in .NET and totally heads down in my professional job that my personal projects took a back seat. I haven't touched any of my personal projects in years so I decided to turn my website into a mini web application just for the hell of it. As much as I wanted to do this in C#, Python even crossed my mind, I had to create this in PHP.  Is it overkill? Yep, was it necessary? Nope. But I just wanted to do it for fun. This is nothing serious and not really meant as software meant for any high security, high performing web applications. I decided to create this back end in PHP for several reasons:
 - My hosting company supports PHP
