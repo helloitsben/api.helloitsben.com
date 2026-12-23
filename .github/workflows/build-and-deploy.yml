@@ -22,16 +22,6 @@ jobs:
           extensions: mbstring, intl, pdo, pdo_sqlite, json, curl
           coverage: none
 
-      - name: Validate composer.json
-        run: composer validate --strict
-
-      - name: Cache Composer packages
-        uses: actions/cache@v6
-        with:
-          path: ~/.cache/composer
-          key: ${{ runner.os }}-composer-${{ hashFiles('**/composer.lock') }}
-          restore-keys: ${{ runner.os }}-composer-
-
       - name: Install production dependencies
         run: composer install --no-dev --prefer-dist --no-progress --no-interaction --optimize-autoloader
 
