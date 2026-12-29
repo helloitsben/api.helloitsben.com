@@ -32,3 +32,12 @@ This is not a full blown API with full CRUD or top of the line security. I took 
 |`/link/{id}`   |Returns a link by ID.   |
 |`/link/title/{name}`   |Returns a link by  friendly name.   |
 
+## AI Assistance & Acknowledgements
+
+- **Author & Project Direction:** Ben (human author)
+- **AI Assistance:** Parts of this codebase were written and refactored with the help of Google Gemini and Claude Code (Claude Sonnet 4.6, Anthropic).  All code and documentation were human-reviewed and tested.
+
+## Disclaimer
+
+- **Educational & Non-Commercial Use:** This repository is shared for educational and personal reference purposes only. It is not offered for sale, and no monetary compensation is expected or requested.
+- **Trademarks:** All product, software, platform, and brand names mentioned in this repository are the property of their respective owners, and their mention does not imply affiliation or endorsement.
