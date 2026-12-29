@@ -8,7 +8,7 @@ I spent over 15 years Architecting and implementing software in .NET and totally
 - My hosting company supports PHP
 - I am not stupid rich and can't afford to host anything on Azure lol
 - My host does support python... but I am on their shared hosting plan which doesn't allow long running processes... (see below)
-- I am not bougie enough to upgrade to their Virtual Private Server plan which let's me run my own server which I can run an full python  web application without the host shutting it down after 60 seconds. LOL
+- I am not bougie enough to upgrade to their Virtual Private Server plan which let's me run my own server which I can run a full python web application without the host shutting it down after 60 seconds. LOL
 
 So, on to the good stuff
 
